@@ -1,0 +1,18 @@
+{
+  "name": "evride-web",
+  "version": "1.0.0",
+  "description": "Official responsive website for the EVRIDE Android application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "evride",
+    "electric-vehicle",
+    "android",
+    "firebase-hosting"
+  ],
+  "author": "EVRIDE",
+  "license": "ISC"
+}

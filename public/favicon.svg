@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="evGreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="evGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#047857" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <!-- Background Badge -->
+  <rect width="64" height="64" rx="16" fill="#042017" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5" />
+  
+  <!-- Outer Eco Leaf Ring -->
+  <circle cx="32" cy="32" r="23" stroke="url(#evGreenGrad)" stroke-width="2.5" stroke-dasharray="88 30" stroke-linecap="round" />
+  
+  <!-- Stylized EV Lightning Bolt + Speed Wings -->
+  <path d="M35 14L21 34H33L28 50L44 28H31L35 14Z" fill="url(#evGreenGrad)" filter="url(#shadow)" />
+  
+  <!-- Small Energy Spark Dot -->
+  <circle cx="44" cy="22" r="2.5" fill="#a7f3d0" />
+</svg>
